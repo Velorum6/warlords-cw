@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T14:08:08Z",
+  "generatedAt": "2026-12-09T19:47:59Z",
   "source": "https://mbwarlords.com/api/v1/clan-wars",
   "disclaimer": "Unofficial fan ladder. Not affiliated with Warlords or TaleWorlds.",
   "counts": {
@@ -1299,7 +1299,7 @@
     }
   ],
   "rankBaseline": {
-    "asOf": "2026-11-09",
+    "asOf": "2026-12-07",
     "ranked": {
       "6a255eb620738f4b9efc04d6": 1,
       "6a2563f620738f4b9efc7005": 2,
